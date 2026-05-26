@@ -1,0 +1,10 @@
+{
+  "totalFiles": 1,
+  "reactComponents": 2,
+  "hooks": 6,
+  "useStateCount": 3,
+  "useEffectCount": 3,
+  "reduxDetected": false,
+  "contextApiDetected": true,
+  "typescriptDetected": false
+}
